@@ -34,3 +34,19 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Chrome Extension
+
+To build the project as a Chrome Extension:
+
+1. Run the build command:
+```bash
+npm run build:extension
+```
+2. This will generate the extension files in the `out` directory.
+
+3. Load the extension in Chrome:
+   - Open Chrome and navigate to `chrome://extensions/`.
+   - Enable "Developer mode" in the top right corner.
+   - Click "Load unpacked".
+   - Select the `out` directory.
