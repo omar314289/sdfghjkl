@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:extension": "next build && tsup src/extension/background.ts src/extension/content.ts --out-dir out --format iife --no-splitting --clean false && cp extension/manifest.json out/manifest.json",
     "start": "next start",
     "lint": "eslint"
   },
@@ -15,12 +16,14 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/chrome": "^0.1.32",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.0.7",
     "tailwindcss": "^4",
+    "tsup": "^8.5.1",
     "typescript": "^5"
   }
 }
